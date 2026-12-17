@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Parliamentary terms as reported by the legislature",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["country_code", "sources", "retrieved_on", "terms"],
+  "properties": {
+    "country_code": {"type": "string", "pattern": "^[a-z]{2}$", "description": "Lowercase ISO 3166-1 alpha-2 code."},
+    "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}},
+    "retrieved_on": {"type": "string", "format": "date"},
+    "terms": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "^[a-z]{2}:parliament:[1-9][0-9]*$"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["start_date", "end_date"],
+        "properties": {
+          "flags": {
+            "type": "array",
+            "description": "Open questions about this record. Omit field for a record-wide concern.",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["checked_on", "comment", "source"],
+              "properties": {
+                "field": {"enum": ["election_date", "start_date", "end_date"]},
+                "checked_on": {"type": "string", "format": "date"},
+                "comment": {"type": "string", "pattern": "\\S"},
+                "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+              }
+            }
+          },
+          "election_date": {"type": "string", "format": "date", "description": "Polling day for the election producing this term, if known."},
+          "start_date": {"type": "string", "format": "date"},
+          "end_date": {"type": ["string", "null"], "format": "date", "description": "May be scheduled. Null if no end date was reported."}
+        }
+      }
+    }
+  }
+}
