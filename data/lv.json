@@ -1,6 +1,10 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/",
+    "https://www.vestnesis.lv/ta/id/146624",
+    "https://www.saeima.lv/steno/2002_8/st0511.htm",
+    "https://www.saeima.lv/lv/sasaukumi/9-saeima/stenogrammas/latvijas-republikas-9-saeimas-rudens-sesijas-pirma-sede-2006-gada-7-novembri/",
     "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2010.pdf",
     "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2011.pdf",
     "https://arhivs.cvk.lv/lv/12-saeimas-velesanu-rezultati/",
@@ -20,6 +24,18 @@
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "lv:parliament:8": {
+      "election_date": "2002-10-05",
+      "start_date": "2002-11-05",
+      "end_date": "2006-11-07",
+      "date_basis": "first_sitting"
+    },
+    "lv:parliament:9": {
+      "election_date": "2006-10-07",
+      "start_date": "2006-11-07",
+      "end_date": "2010-11-02",
+      "date_basis": "first_sitting"
+    },
     "lv:parliament:10": {
       "election_date": "2010-10-02",
       "start_date": "2010-11-02",
