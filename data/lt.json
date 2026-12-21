@@ -1,0 +1,17 @@
+{
+  "country_code": "lt",
+  "sources": [
+    "https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354",
+    "https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049",
+    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/"
+  ],
+  "retrieved_on": "2026-12-21",
+  "terms": {
+    "lt:parliament:14": {
+      "election_date": "2024-10-13",
+      "start_date": "2024-11-14",
+      "end_date": null,
+      "date_basis": "first_sitting"
+    }
+  }
+}

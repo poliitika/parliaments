@@ -27,7 +27,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "start_date", "end_date"]},
+                "field": {"enum": ["election_date", "start_date", "end_date", "date_basis"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
@@ -35,6 +35,10 @@
             }
           },
           "election_date": {"type": "string", "format": "date", "description": "Polling day for the election producing this term, if known."},
+          "date_basis": {
+            "enum": ["session_calendar", "first_sitting", "result_confirmation"],
+            "description": "Event defining the parliamentary term boundary. See country notes for older records without this field."
+          },
           "start_date": {"type": "string", "format": "date"},
           "end_date": {"type": ["string", "null"], "format": "date", "description": "May be scheduled. Null if no end date was reported."}
         }

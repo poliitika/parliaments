@@ -1,0 +1,17 @@
+{
+  "country_code": "fi",
+  "sources": [
+    "https://www.finlex.fi/fi/lainsaadanto/1999/731",
+    "https://valtioneuvosto.fi/en/-/1410853/results-of-parliamentary-elections-available-online-on-2-april-starting-at-20.00",
+    "https://valtioneuvosto.fi/-/1410853/eduskuntavaalien-vahvistetut-tulokset-nyt-verkossa"
+  ],
+  "retrieved_on": "2026-12-21",
+  "terms": {
+    "fi:parliament:2023": {
+      "election_date": "2023-04-02",
+      "start_date": "2023-04-05",
+      "end_date": null,
+      "date_basis": "result_confirmation"
+    }
+  }
+}

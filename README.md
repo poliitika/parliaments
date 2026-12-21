@@ -12,6 +12,20 @@ The API covers terms VII–XV, not earlier legislatures. `ee:parliament:15` is t
 
 `start_date` and `end_date` preserve the API's `startDate` and `endDate` (the extent of its session calendar). These are not necessarily the first sitting or legal mandate boundaries. For example, the API starts term VII on 28 September 1992, while the [official history](https://www.riigikogu.ee/en/introduction-and-history/history-riigikogu/7th-riigikogu/) reports the first sitting on 5 October. An end date after `retrieved_on` is scheduled, not observed.
 
+## Finland (`fi`)
+
+[Eduskunta / Riksdagen](data/fi.json) uses the election year as the term ID suffix, not an ordinal. Under [Constitution § 24](https://www.finlex.fi/fi/lainsaadanto/1999/731), the institution's term starts on confirmation of the results (`date_basis: result_confirmation`). The [2 April 2023 vote](https://valtioneuvosto.fi/en/-/1410853/results-of-parliamentary-elections-available-online-on-2-april-starting-at-20.00) was [confirmed on 5 April](https://valtioneuvosto.fi/-/1410853/eduskuntavaalien-vahvistetut-tulokset-nyt-verkossa), before the opening ceremony.
+
+## Latvia (`lv`)
+
+[14th and 15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the handover therefore use 3 November 2026.
+
+## Lithuania (`lt`)
+
+[XIV Seimas](data/lt.json). The ID suffix is the legislature number. `election_date` is the [first round on 13 October 2024](https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354), not the 27 October runoffs. The [first sitting](https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049) on 14 November defines the start (`date_basis: first_sitting`). See also [IPU Parline](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/).
+
+An unknown end date is `null`. Never impute it from the nominal term length. The Estonian snapshot predates `date_basis` and uses the session calendar.
+
 ## Corrections
 
 Optional `flags` describe open questions, not confirmed errors. [Report an issue, add a flag or submit a correction](docs/CONTRIBUTING.md).

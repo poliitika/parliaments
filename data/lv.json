@@ -1,0 +1,25 @@
+{
+  "country_code": "lv",
+  "sources": [
+    "https://www.saeima.lv/lv/sasaukumi/14-saeima/",
+    "https://www.saeima.lv/lv/aktualitates/31567-rit-uz-pirmo-sedi-sanaks-14-saeima/",
+    "https://www.saeima.lv/lv/sasaukumi/15-saeima/",
+    "https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/",
+    "https://www.saeima.lv/lv/aktualitates/apstiprinatas-15-saeimas-pilnvaras/"
+  ],
+  "retrieved_on": "2026-12-21",
+  "terms": {
+    "lv:parliament:14": {
+      "election_date": "2022-10-01",
+      "start_date": "2022-11-01",
+      "end_date": "2026-11-03",
+      "date_basis": "first_sitting"
+    },
+    "lv:parliament:15": {
+      "election_date": "2026-10-03",
+      "start_date": "2026-11-03",
+      "end_date": null,
+      "date_basis": "first_sitting"
+    }
+  }
+}
