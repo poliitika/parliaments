@@ -1,6 +1,8 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://www.saeima.lv/lv/sasaukumi/7-saeima/",
+    "https://www.saeima.lv/steno/1998/st0311.html",
     "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/",
     "https://www.vestnesis.lv/ta/id/146624",
     "https://www.saeima.lv/steno/2002_8/st0511.htm",
@@ -24,6 +26,12 @@
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "lv:parliament:7": {
+      "election_date": "1998-10-03",
+      "start_date": "1998-11-03",
+      "end_date": "2002-11-05",
+      "date_basis": "first_sitting"
+    },
     "lv:parliament:8": {
       "election_date": "2002-10-05",
       "start_date": "2002-11-05",

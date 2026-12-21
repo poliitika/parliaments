@@ -24,11 +24,11 @@ For 1999–2019 the boundaries are derived from polling days and the statutory c
 
 ## Latvia (`lv`)
 
-[8th–15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the latest handover therefore use 3 November 2026. The early 2011 election led to an October handover instead of the usual November date.
+[7th–15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the latest handover therefore use 3 November 2026. The early 2011 election led to an October handover instead of the usual November date.
 
 ## Lithuania (`lt`)
 
-[XII–XIV Seimas](data/lt.json). The ID suffix is the legislature number. Each term starts at its first sitting and ends when the next term opens. For 2024, `election_date` is the [first round on 13 October 2024](https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354), not the 27 October runoffs. The [first sitting](https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049) on 14 November defines the start (`date_basis: first_sitting`). See also [IPU Parline](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/).
+[XI–XIV Seimas](data/lt.json). The [XI Seimas opened on 16 November 2012](https://www2.lrs.lt/sip/portal.show?p_k=1&p_r=35616&printVersion=1), before the two district reruns in March 2013. The ID suffix is the legislature number. Each term starts at its first sitting and ends when the next term opens. For 2024, `election_date` is the [first round on 13 October 2024](https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354), not the 27 October runoffs. The [first sitting](https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049) on 14 November defines the start (`date_basis: first_sitting`). See also [IPU Parline](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/).
 
 An unknown end date is `null`. Never impute it from the nominal term length. The Estonian snapshot predates `date_basis` and uses the session calendar.
 
