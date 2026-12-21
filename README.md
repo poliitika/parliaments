@@ -20,7 +20,7 @@ For 2003–2019 the boundaries are derived from polling days and the statutory c
 
 ## Latvia (`lv`)
 
-[14th and 15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the handover therefore use 3 November 2026.
+[13th–15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the handover therefore use 3 November 2026.
 
 ## Lithuania (`lt`)
 

@@ -1,6 +1,9 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://arhivs.cvk.lv/lv/13-saeimas-velesanas/",
+    "https://www.saeima.lv/lv/aktualitates/27346-par-13-saeimas-pirmas-sedes-darba-kartibu/",
+    "https://www.saeima.lv/lv/aktualitates/27376-ievelets-13-saeimas-prezidijs/",
     "https://www.saeima.lv/lv/sasaukumi/14-saeima/",
     "https://www.saeima.lv/lv/aktualitates/31567-rit-uz-pirmo-sedi-sanaks-14-saeima/",
     "https://www.saeima.lv/lv/sasaukumi/15-saeima/",
@@ -9,6 +12,12 @@
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "lv:parliament:13": {
+      "election_date": "2018-10-06",
+      "start_date": "2018-11-06",
+      "end_date": "2022-11-01",
+      "date_basis": "first_sitting"
+    },
     "lv:parliament:14": {
       "election_date": "2022-10-01",
       "start_date": "2022-11-01",
