@@ -3,10 +3,46 @@
   "sources": [
     "https://www.finlex.fi/fi/lainsaadanto/1999/731",
     "https://valtioneuvosto.fi/en/-/1410853/results-of-parliamentary-elections-available-online-on-2-april-starting-at-20.00",
-    "https://valtioneuvosto.fi/-/1410853/eduskuntavaalien-vahvistetut-tulokset-nyt-verkossa"
+    "https://valtioneuvosto.fi/-/1410853/eduskuntavaalien-vahvistetut-tulokset-nyt-verkossa",
+    "https://data.ipu.org/election-summary/HTML/2111_03.htm",
+    "https://data.ipu.org/election-summary/HTML/2111_07.htm",
+    "https://data.ipu.org/election-summary/HTML/2111_11.htm",
+    "https://www.osce.org/odihr/elections/finland",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714",
+    "https://www.finlex.fi/fi/lainsaadanto/1998/714"
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "fi:parliament:2003": {
+      "election_date": "2003-03-16",
+      "start_date": "2003-03-19",
+      "end_date": "2007-03-21",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:2007": {
+      "election_date": "2007-03-18",
+      "start_date": "2007-03-21",
+      "end_date": "2011-04-20",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:2011": {
+      "election_date": "2011-04-17",
+      "start_date": "2011-04-20",
+      "end_date": "2015-04-22",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:2015": {
+      "election_date": "2015-04-19",
+      "start_date": "2015-04-22",
+      "end_date": "2019-04-17",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:2019": {
+      "election_date": "2019-04-14",
+      "start_date": "2019-04-17",
+      "end_date": "2023-04-05",
+      "date_basis": "result_confirmation"
+    },
     "fi:parliament:2023": {
       "election_date": "2023-04-02",
       "start_date": "2023-04-05",
