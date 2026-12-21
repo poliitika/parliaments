@@ -1,6 +1,8 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://www.saeima.lv/lv/sasaukumi/6-saeima/",
+    "https://www.saeima.lv/steno/st_95/st0711.html",
     "https://www.saeima.lv/lv/sasaukumi/7-saeima/",
     "https://www.saeima.lv/steno/1998/st0311.html",
     "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/",
@@ -26,6 +28,20 @@
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "lv:parliament:6": {
+      "election_date": "1995-09-30",
+      "start_date": "1995-11-07",
+      "end_date": "1998-11-03",
+      "date_basis": "first_sitting",
+      "flags": [
+        {
+          "field": "election_date",
+          "checked_on": "2026-12-21",
+          "comment": "The schema stores one date; polling began on 30 September and continued on 1 October 1995.",
+          "source": "https://www.saeima.lv/lv/sasaukumi/6-saeima/"
+        }
+      ]
+    },
     "lv:parliament:7": {
       "election_date": "1998-10-03",
       "start_date": "1998-11-03",

@@ -24,7 +24,7 @@ For 1999–2019 the boundaries are derived from polling days and the statutory c
 
 ## Latvia (`lv`)
 
-[7th–15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the latest handover therefore use 3 November 2026. The early 2011 election led to an October handover instead of the usual November date.
+[6th–15th Saeima](data/lv.json). The [1995 election](https://www.saeima.lv/lv/sasaukumi/6-saeima/) ran from 30 September through 1 October; `election_date` is the first day. The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the latest handover therefore use 3 November 2026. The early 2011 election led to an October handover instead of the usual November date.
 
 ## Lithuania (`lt`)
 
