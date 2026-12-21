@@ -16,17 +16,19 @@ The API covers terms VII–XV, not earlier legislatures. `ee:parliament:15` is t
 
 [Eduskunta / Riksdagen](data/fi.json) uses the election year as the term ID suffix, not an ordinal. Under [Constitution § 24](https://www.finlex.fi/fi/lainsaadanto/1999/731), the institution's term starts on confirmation of the results (`date_basis: result_confirmation`). The [2 April 2023 vote](https://valtioneuvosto.fi/en/-/1410853/results-of-parliamentary-elections-available-online-on-2-april-starting-at-20.00) was [confirmed on 5 April](https://valtioneuvosto.fi/-/1410853/eduskuntavaalien-vahvistetut-tulokset-nyt-verkossa), before the opening ceremony.
 
+For 1987, use the first of two polling days. The confirmation deadline was the fifth day after the second polling day ([1985 amendment](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370)), then the fifth day after the single polling day in 1991 and 1995 ([1990 amendment](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/434)). These boundaries follow the statutory schedule, not individually checked confirmation minutes.
+
 For [1999](https://otos.stat.fi/handle/123456789/17135), before the current Constitution took effect, [HE 1/1998, commentary on § 24](https://www.finlex.fi/fi/hallituksen-esitykset/1998/1) describes the existing confirmation practice. The 24 March start is calculated, not taken from a confirmation protocol.
 
 For 1999–2019 the boundaries are derived from polling days and the statutory confirmation rule ([Election Act § 95](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714), [consolidated text](https://www.finlex.fi/fi/lainsaadanto/1998/714)): the third day after the election. `end_date` is the handover boundary, the next term's start, not the last full day in office. These are institutional dates, not dates copied from individual biographies. Polling days: IPU [2003](https://data.ipu.org/election-summary/HTML/2111_03.htm), [2007](https://data.ipu.org/election-summary/HTML/2111_07.htm), [2011](https://data.ipu.org/election-summary/HTML/2111_11.htm), [OSCE/ODIHR calendar](https://www.osce.org/odihr/elections/finland) for 2015–2023.
 
 ## Latvia (`lv`)
 
-[13th–15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the handover therefore use 3 November 2026.
+[10th–15th Saeima](data/lv.json). The ID suffix is the legislature number. The [first sitting of the next legislature](https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/) ends the previous term (`date_basis: first_sitting`). Both sides of the latest handover therefore use 3 November 2026. The early 2011 election led to an October handover instead of the usual November date.
 
 ## Lithuania (`lt`)
 
-[XIV Seimas](data/lt.json). The ID suffix is the legislature number. `election_date` is the [first round on 13 October 2024](https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354), not the 27 October runoffs. The [first sitting](https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049) on 14 November defines the start (`date_basis: first_sitting`). See also [IPU Parline](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/).
+[XII–XIV Seimas](data/lt.json). The ID suffix is the legislature number. Each term starts at its first sitting and ends when the next term opens. For 2024, `election_date` is the [first round on 13 October 2024](https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354), not the 27 October runoffs. The [first sitting](https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049) on 14 November defines the start (`date_basis: first_sitting`). See also [IPU Parline](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/).
 
 An unknown end date is `null`. Never impute it from the nominal term length. The Estonian snapshot predates `date_basis` and uses the session calendar.
 

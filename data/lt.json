@@ -3,7 +3,12 @@
   "sources": [
     "https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354",
     "https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049",
-    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/"
+    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/",
+    "https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.275302/",
+    "https://www2.lrs.lt/sip/portal.show?p_k=2&p_r=35435&p_t=273105",
+    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20201011/",
+    "https://e-seimas.lrs.lt/rs/legalact/TAK/007c7c40ab1511e68987e8320e9a5185/",
+    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20161009/"
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
@@ -11,6 +16,18 @@
       "election_date": "2024-10-13",
       "start_date": "2024-11-14",
       "end_date": null,
+      "date_basis": "first_sitting"
+    },
+    "lt:parliament:13": {
+      "election_date": "2020-10-11",
+      "start_date": "2020-11-13",
+      "end_date": "2024-11-14",
+      "date_basis": "first_sitting"
+    },
+    "lt:parliament:12": {
+      "election_date": "2016-10-09",
+      "start_date": "2016-11-14",
+      "end_date": "2020-11-13",
       "date_basis": "first_sitting"
     }
   }

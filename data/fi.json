@@ -1,6 +1,14 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17136",
+    "https://otos.stat.fi/handle/123456789/17137",
+    "https://otos.stat.fi/handle/123456789/17132",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1928/7",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/434",
+    "https://www.finlex.fi/fi/hallituksen-esitykset/1995/175",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1995/1643",
     "https://otos.stat.fi/handle/123456789/17135",
     "https://www.finlex.fi/fi/hallituksen-esitykset/1998/1",
     "https://www.finlex.fi/fi/lainsaadanto/1999/731",
@@ -15,6 +23,24 @@
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "fi:parliament:1987": {
+      "election_date": "1987-03-15",
+      "start_date": "1987-03-21",
+      "end_date": "1991-03-22",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:1991": {
+      "election_date": "1991-03-17",
+      "start_date": "1991-03-22",
+      "end_date": "1995-03-24",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:1995": {
+      "election_date": "1995-03-19",
+      "start_date": "1995-03-24",
+      "end_date": "1999-03-24",
+      "date_basis": "result_confirmation"
+    },
     "fi:parliament:1999": {
       "election_date": "1999-03-21",
       "start_date": "1999-03-24",

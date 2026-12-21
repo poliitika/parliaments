@@ -1,6 +1,14 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2010.pdf",
+    "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2011.pdf",
+    "https://arhivs.cvk.lv/lv/12-saeimas-velesanu-rezultati/",
+    "https://www.saeima.lv/lv/sasaukumi/10-saeima/stenogrammas/latvijas-republikas-10-saeimas-rudens-sesijas-pirma-sede-2010-gada-2-novembri/",
+    "https://www.saeima.lv/lv/sasaukumi/11-saeima/stenogrammas/latvijas-republikas-11-saeimas-rudens-sesijas-pirma-sede-2011-gada-17-oktobri/",
+    "https://www.saeima.lv/lv/sasaukumi/12-saeima/stenogrammas/latvijas-republikas-12-saeimas-rudens-sesijas-pirma-sede-2014-gada-4-novembri/",
+    "https://www.saeima.lv/files/PP/Saeimasgadaparskats2011.pdf",
+    "https://likumi.lv/ta/en/en/id/57980-latvijas-republikas-satversme",
     "https://arhivs.cvk.lv/lv/13-saeimas-velesanas/",
     "https://www.saeima.lv/lv/aktualitates/27346-par-13-saeimas-pirmas-sedes-darba-kartibu/",
     "https://www.saeima.lv/lv/aktualitates/27376-ievelets-13-saeimas-prezidijs/",
@@ -12,6 +20,40 @@
   ],
   "retrieved_on": "2026-12-21",
   "terms": {
+    "lv:parliament:10": {
+      "election_date": "2010-10-02",
+      "start_date": "2010-11-02",
+      "end_date": "2011-10-17",
+      "date_basis": "first_sitting",
+      "flags": [
+        {
+          "field": "end_date",
+          "checked_on": "2026-12-21",
+          "comment": "The Saeima annual report gives 16 October as its last day. This dataset uses the successor's first sitting on 17 October as the boundary; Constitution article 49 continued members' mandates until then.",
+          "source": "https://www.saeima.lv/files/PP/Saeimasgadaparskats2011.pdf"
+        }
+      ]
+    },
+    "lv:parliament:11": {
+      "election_date": "2011-09-17",
+      "start_date": "2011-10-17",
+      "end_date": "2014-11-04",
+      "date_basis": "first_sitting",
+      "flags": [
+        {
+          "field": "start_date",
+          "checked_on": "2026-12-21",
+          "comment": "The Saeima annual report's overview says 17 November; the contemporaneous first-sitting transcript confirms 17 October.",
+          "source": "https://www.saeima.lv/files/PP/Saeimasgadaparskats2011.pdf"
+        }
+      ]
+    },
+    "lv:parliament:12": {
+      "election_date": "2014-10-04",
+      "start_date": "2014-11-04",
+      "end_date": "2018-11-06",
+      "date_basis": "first_sitting"
+    },
     "lv:parliament:13": {
       "election_date": "2018-10-06",
       "start_date": "2018-11-06",
