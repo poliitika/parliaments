@@ -14,13 +14,13 @@ For terms VII–XV, `start_date` and `end_date` preserve the API's session calen
 
 For terms I–V, `date_basis: legislative_period` records the date range in each overview of the Riigikogu's legislative activity. The first sitting can fall later than the start of this period. The last day of the fifth period is 2 October 1934. The state regent formally ended the fifth Riigikogu's powers effective 1 January 1938. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/) · [Riigi Teataja 1937, no. 103, art. 841](https://dea.digar.ee/?a=d&d=AKriigiteataja19371230.2.11)
 
-| Term | Polling period |
-| --- | --- |
-| [I](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/) | 27–29 November 1920 |
-| [II](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/ii-riigikogu-koosseis/) | 5–7 May 1923 |
-| [III](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iii-riigikogu-koosseis/) | 15–17 May 1926 |
-| [IV](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iv-riigikogu-koosseis/) | 11–13 May 1929 |
-| [V](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/v-riigikogu-koosseis/) | 21–23 May 1932 |
+| Term | Polling period | First sitting |
+| --- | --- | --- |
+| [I](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/) | 27–29 November 1920 | [4 January 1921](https://dea.digar.ee/?a=d&d=paevalehtew19210105.2.8) |
+| [II](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/ii-riigikogu-koosseis/) | 5–7 May 1923 | [7 June 1923](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/7) |
+| [III](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iii-riigikogu-koosseis/) | 15–17 May 1926 | [22 June 1926](https://dea.digar.ee/?a=d&d=postimeesew19260623.2.8) |
+| [IV](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iv-riigikogu-koosseis/) | 11–13 May 1929 | [2 July 1929](https://dea.digar.ee/?a=d&d=postimeesew19290703.2.13) |
+| [V](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/v-riigikogu-koosseis/) | 21–23 May 1932 | [20 June 1932](https://dea.digar.ee/?a=d&d=postimeesew19320622.2.37) |
 
 ## Finland (`fi`)
 
