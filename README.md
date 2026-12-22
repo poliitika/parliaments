@@ -21,6 +21,11 @@ For terms I–V, `date_basis: legislative_period` records the date range in each
 | [III](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iii-riigikogu-koosseis/) | 15–17 May 1926 | [22 June 1926](https://dea.digar.ee/?a=d&d=postimeesew19260623.2.8) |
 | [IV](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iv-riigikogu-koosseis/) | 11–13 May 1929 | [2 July 1929](https://dea.digar.ee/?a=d&d=postimeesew19290703.2.13) |
 | [V](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/v-riigikogu-koosseis/) | 21–23 May 1932 | [20 June 1932](https://dea.digar.ee/?a=d&d=postimeesew19320622.2.37) |
+| [VI](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/vi-riigikogu-riigivolikogu-ja-riiginoukogu/) | 24–25 February 1938 (Riigivolikogu) | [21 April 1938](https://dea.digar.ee/?a=d&d=postimeesew19380421.2.19) |
+
+Term VI also uses `date_basis: legislative_period`. The two chambers first convened on 21 April, after the reported 7 April start. The president called for new compositions of both chambers on 5 July 1940, the end recorded by the Riigikogu history. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/vi-riigikogu-riigivolikogu-ja-riiginoukogu/) · [Decision of 5 July 1940](https://dea.digar.ee/?a=d&d=AKriigiteataja19400706.2.3)
+
+The February poll was for the 80-seat Riigivolikogu. Each constituency returned one person. In constituencies with a sole candidate, the electoral committee declared the candidate elected without a poll. The 40-member Riiginõukogu comprised 24 members selected by municipalities and other bodies, six ex officio members and ten appointed by the state regent. [Constitution, §§ 66–67 and 84](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.3) · [Riigivolikogu Election Act, §§ 40 and 71](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.5) · [Riiginõukogu Formation Act](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.6)
 
 ## Finland (`fi`)
 

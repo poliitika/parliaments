@@ -8,7 +8,12 @@
     "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iii-riigikogu-koosseis/",
     "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iv-riigikogu-koosseis/",
     "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/v-riigikogu-koosseis/",
-    "https://dea.digar.ee/?a=d&d=AKriigiteataja19371230.2.11"
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19371230.2.11",
+    "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/vi-riigikogu-riigivolikogu-ja-riiginoukogu/",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.3",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.5",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.6",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19400706.2.3"
   ],
   "retrieved_on": "2026-12-22",
   "terms": {
@@ -49,6 +54,12 @@
           "source": "https://dea.digar.ee/?a=d&d=AKriigiteataja19371230.2.11"
         }
       ]
+    },
+    "ee:parliament:6": {
+      "start_date": "1938-04-07",
+      "end_date": "1940-07-05",
+      "election_date": "1938-02-24",
+      "date_basis": "legislative_period"
     },
     "ee:parliament:7": {
       "start_date": "1992-09-28",
