@@ -12,6 +12,12 @@ The API covers terms VII–XV. `ee:parliament:15` is the XV Riigikogu. The API's
 
 For terms VII–XV, `start_date` and `end_date` preserve the API's session calendar. It starts term VII on 28 September 1992. The first sitting took place on 5 October. An end date after `retrieved_on` is scheduled. [Official history of term VII](https://www.riigikogu.ee/en/introduction-and-history/history-riigikogu/7th-riigikogu/)
 
+The XV Riigikogu election took place on 5 March 2023 (`election_date`). [Official election archive](https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2023)
+
+The National Electoral Committee adopted decision no. 79 on 30 March. Riigi Teataja published it on 31 March. Under § 74(3) of the Riigikogu Election Act, the results were declared the following day, 1 April 2023. The elected members' powers began that day under § 61 of the Constitution. [Decision no. 79](https://www.riigiteataja.ee/akt/331032023001) · [Election Act § 74](https://www.riigiteataja.ee/akt/103012020013#para74) · [Constitution § 61](https://www.riigiteataja.ee/akt/115052015002#para61)
+
+The first sitting took place on 10 April 2023. The API's session calendar also begins on 10 April, the `start_date` recorded for `ee:parliament:15`. [First sitting](https://stenogrammid.riigikogu.ee/et/202304101400) · [Riigikogu API, term XV](https://api.riigikogu.ee/api/memberships/15)
+
 For terms I–V, `date_basis: legislative_period` records the date range in each overview of the Riigikogu's legislative activity. The first sitting can fall later than the start of this period. The last day of the fifth period is 2 October 1934. The state regent formally ended the fifth Riigikogu's powers effective 1 January 1938. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/) · [Riigi Teataja 1937, no. 103, art. 841](https://dea.digar.ee/?a=d&d=AKriigiteataja19371230.2.11)
 
 | Term | Polling period | First sitting |
