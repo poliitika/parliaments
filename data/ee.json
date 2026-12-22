@@ -13,9 +13,35 @@
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.3",
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.5",
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.6",
-    "https://dea.digar.ee/?a=d&d=AKriigiteataja19400706.2.3"
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19400706.2.3",
+    "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/eestimaa-ajutine-maanoukogu-ehk-maapaev/",
+    "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/",
+    "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/rahvuskogu/"
   ],
   "retrieved_on": "2026-12-22",
+  "assemblies": {
+    "ee:assembly:maapaev": {
+      "name": "Eestimaa Ajutine Maanõukogu",
+      "start_date": "1917-07-14",
+      "end_date": "1919-04-23",
+      "date_basis": "activity_period",
+      "source": "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/eestimaa-ajutine-maanoukogu-ehk-maapaev/"
+    },
+    "ee:assembly:asutav-kogu": {
+      "name": "Asutav Kogu",
+      "start_date": "1919-04-23",
+      "end_date": "1920-12-20",
+      "date_basis": "activity_period",
+      "source": "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/"
+    },
+    "ee:assembly:rahvuskogu": {
+      "name": "Rahvuskogu",
+      "start_date": "1937-02-18",
+      "end_date": "1937-08-17",
+      "date_basis": "sitting_dates",
+      "source": "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/rahvuskogu/"
+    }
+  },
   "terms": {
     "ee:parliament:1": {
       "start_date": "1920-12-20",

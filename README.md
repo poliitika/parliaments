@@ -27,6 +27,14 @@ Term VI also uses `date_basis: legislative_period`. The two chambers first conve
 
 The February poll was for the 80-seat Riigivolikogu. Each constituency returned one person. In constituencies with a sole candidate, the electoral committee declared the candidate elected without a poll. The 40-member Riiginõukogu comprised 24 members selected by municipalities and other bodies, six ex officio members and ten appointed by the state regent. [Constitution, §§ 66–67 and 84](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.3) · [Riigivolikogu Election Act, §§ 40 and 71](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.5) · [Riiginõukogu Formation Act](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.6)
 
+### Other representative assemblies
+
+`assemblies` gives each body its own ID, name and dates. `activity_period` follows the period of activity reported by the Riigikogu. `sitting_dates` gives the first and last sitting.
+
+- **Maapäev** was the representative council of the Estonian governorate. Its reported period ends on 23 April 1919. The Riigikogu history dates its last sitting to 1–5 February and its formal transfer of powers to 24 April. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/eestimaa-ajutine-maanoukogu-ehk-maapaev/)
+- **Asutav Kogu** was elected on 5–7 April 1919. It began work on 23 April and exercised legislative power until 20 December 1920, when the first Riigikogu took office. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/asutav-kogu/)
+- **Rahvuskogu** convened to draft the constitution. Its 80-member first chamber was elected on 12–14 December 1936. Its 40-member second chamber comprised representatives and appointees. The first and last sittings took place on 18 February and 17 August 1937. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/rahvuskogu/)
+
 ## Finland (`fi`)
 
 [Eduskunta / Riksdagen](data/fi.json) uses the election year as the term ID suffix, not an ordinal. Under [Constitution § 24](https://www.finlex.fi/fi/lainsaadanto/1999/731), the institution's term starts on confirmation of the results (`date_basis: result_confirmation`). The [2 April 2023 vote](https://valtioneuvosto.fi/en/-/1410853/results-of-parliamentary-elections-available-online-on-2-april-starting-at-20.00) was [confirmed on 5 April](https://valtioneuvosto.fi/-/1410853/eduskuntavaalien-vahvistetut-tulokset-nyt-verkossa), before the opening ceremony.
