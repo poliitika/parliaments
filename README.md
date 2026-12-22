@@ -2,15 +2,25 @@
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
-`data/<country_code>.json` maps `terms` IDs to dates reported by the national legislature. `election_date`, when present, is polling day. Do not infer the legal duration of individual mandates from this dataset. [JSON Schema](terms.schema.json)
+`data/<country_code>.json` maps `terms` IDs to dates reported by the national legislature. `election_date`, when present, is the first polling day. The country notes explain how to interpret `start_date` and `end_date`. [JSON Schema](terms.schema.json)
 
 ## Estonia (`ee`)
 
 [Estonian snapshot](data/ee.json) · [Riigikogu API](https://api.riigikogu.ee/api/memberships) · [Election archive](https://www.valimised.ee/en/previous-elections)
 
-The API covers terms VII–XV, not earlier legislatures. `ee:parliament:15` is the XV Riigikogu. The API's `memberships` endpoint returns terms and sessions, not individual members. Match each term to its Riigikogu election in the archive.
+The API covers terms VII–XV. `ee:parliament:15` is the XV Riigikogu. The API's `memberships` endpoint returns terms and sessions. Match these terms to the Riigikogu elections in the archive.
 
-`start_date` and `end_date` preserve the API's `startDate` and `endDate` (the extent of its session calendar). These are not necessarily the first sitting or legal mandate boundaries. For example, the API starts term VII on 28 September 1992, while the [official history](https://www.riigikogu.ee/en/introduction-and-history/history-riigikogu/7th-riigikogu/) reports the first sitting on 5 October. An end date after `retrieved_on` is scheduled, not observed.
+For terms VII–XV, `start_date` and `end_date` preserve the API's session calendar. It starts term VII on 28 September 1992. The first sitting took place on 5 October. An end date after `retrieved_on` is scheduled. [Official history of term VII](https://www.riigikogu.ee/en/introduction-and-history/history-riigikogu/7th-riigikogu/)
+
+For terms I–V, `date_basis: legislative_period` records the date range in each overview of the Riigikogu's legislative activity. The first sitting can fall later than the start of this period. The last day of the fifth period is 2 October 1934. The state regent formally ended the fifth Riigikogu's powers effective 1 January 1938. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/) · [Riigi Teataja 1937, no. 103, art. 841](https://dea.digar.ee/?a=d&d=AKriigiteataja19371230.2.11)
+
+| Term | Polling period |
+| --- | --- |
+| [I](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/) | 27–29 November 1920 |
+| [II](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/ii-riigikogu-koosseis/) | 5–7 May 1923 |
+| [III](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iii-riigikogu-koosseis/) | 15–17 May 1926 |
+| [IV](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/iv-riigikogu-koosseis/) | 11–13 May 1929 |
+| [V](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/v-riigikogu-koosseis/) | 21–23 May 1932 |
 
 ## Finland (`fi`)
 
@@ -30,7 +40,7 @@ For 1999–2019 the boundaries are derived from polling days and the statutory c
 
 [XI–XIV Seimas](data/lt.json). The [XI Seimas opened on 16 November 2012](https://www2.lrs.lt/sip/portal.show?p_k=1&p_r=35616&printVersion=1), before the two district reruns in March 2013. The ID suffix is the legislature number. Each term starts at its first sitting and ends when the next term opens. For 2024, `election_date` is the [first round on 13 October 2024](https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35354), not the 27 October runoffs. The [first sitting](https://www.lrs.lt/sip/portal.show?p6=25&p_k=2&p_r=35403&p_t=290049) on 14 November defines the start (`date_basis: first_sitting`). See also [IPU Parline](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013/).
 
-An unknown end date is `null`. Never impute it from the nominal term length. The Estonian snapshot predates `date_basis` and uses the session calendar.
+An unknown end date is `null`. Never impute it from the nominal term length. Estonian terms VII–XV use the session calendar when `date_basis` is absent.
 
 ## Corrections
 
