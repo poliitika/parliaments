@@ -1,8 +1,10 @@
 {
   "country_code": "lv",
   "sources": [
-    "https://www.saeima.lv/lv/sasaukumi/6-saeima/",
+    "https://www.saeima.lv/lv/sasaukumi/5-saeima/",
+    "https://www.saeima.lv/steno/st_93/060793.html",
     "https://www.saeima.lv/steno/st_95/st0711.html",
+    "https://www.saeima.lv/lv/sasaukumi/6-saeima/",
     "https://www.saeima.lv/lv/sasaukumi/7-saeima/",
     "https://www.saeima.lv/steno/1998/st0311.html",
     "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/",
@@ -26,8 +28,22 @@
     "https://www.saeima.lv/lv/aktualitates/otrdien-uz-pirmo-sedi-sanaks-15-saeima/",
     "https://www.saeima.lv/lv/aktualitates/apstiprinatas-15-saeimas-pilnvaras/"
   ],
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-29",
   "terms": {
+    "lv:parliament:5": {
+      "election_date": "1993-06-05",
+      "start_date": "1993-07-06",
+      "end_date": "1995-11-07",
+      "date_basis": "first_sitting",
+      "flags": [
+        {
+          "field": "election_date",
+          "checked_on": "2026-12-29",
+          "comment": "Polling began on 5 June and continued on 6 June 1993. The term record uses the first day.",
+          "source": "https://www.saeima.lv/lv/sasaukumi/5-saeima/"
+        }
+      ]
+    },
     "lv:parliament:6": {
       "election_date": "1995-09-30",
       "start_date": "1995-11-07",
