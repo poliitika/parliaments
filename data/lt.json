@@ -15,7 +15,9 @@
     "https://get.data.gov.lt/datasets/gov/lrsk/kadencijos_sesijos/Kadencija",
     "https://pre-prod.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/index.html",
     "https://get.data.gov.lt/datasets/gov/lrsk/kadencijos_sesijos/Sesija/:format/csv",
-    "https://pre-prod.vrk.lt/lt/2004-m-spalio-10-d-lietuvos-respublikos-seimo-rinkimai/2004-m-spalio-10-d-lietuvos-respublikos"
+    "https://pre-prod.vrk.lt/lt/2004-m-spalio-10-d-lietuvos-respublikos-seimo-rinkimai/2004-m-spalio-10-d-lietuvos-respublikos",
+    "https://pre-prod.vrk.lt/lt/2000-m-spalio-8-d-lietuvos-respublikos-seimo-rinkimai/2000-m-spalio-8-d-lietuvos-respublikos-seimo",
+    "https://pre-prod.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/grafikas.htm"
   ],
   "retrieved_on": "2026-12-29",
   "terms": {
@@ -53,6 +55,12 @@
       "election_date": "2004-10-10",
       "start_date": "2004-11-15",
       "end_date": "2008-11-17",
+      "date_basis": "first_sitting"
+    },
+    "lt:parliament:8": {
+      "election_date": "2000-10-08",
+      "start_date": "2000-10-19",
+      "end_date": "2004-11-15",
       "date_basis": "first_sitting"
     }
   }
