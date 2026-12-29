@@ -1,6 +1,8 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17123",
+    "https://ldf.fi/semparl/sparql?query=SELECT%20%3Fp%20%3Fo%20WHERE%20%7B%20%3Chttp://ldf.fi/semparl/times/electoral-terms/e_1966-04-05-1970-03-22%3E%20%3Fp%20%3Fo%20%7D&format=json",
     "https://otos.stat.fi/handle/123456789/17125",
     "https://otos.stat.fi/handle/123456789/17126",
     "https://otos.stat.fi/handle/123456789/17127",
@@ -30,6 +32,12 @@
   ],
   "retrieved_on": "2026-12-29",
   "terms": {
+    "fi:parliament:1966": {
+      "election_date": "1966-03-20",
+      "start_date": "1966-04-05",
+      "end_date": "1970-03-23",
+      "date_basis": "legislative_period"
+    },
     "fi:parliament:1970": {
       "election_date": "1970-03-15",
       "start_date": "1970-03-23",
