@@ -1,6 +1,9 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17125",
+    "https://otos.stat.fi/handle/123456789/17126",
+    "https://otos.stat.fi/handle/123456789/17127",
     "https://otos.stat.fi/handle/123456789/17131",
     "https://otos.stat.fi/handle/123456789/17130",
     "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391",
@@ -25,8 +28,26 @@
     "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714",
     "https://www.finlex.fi/fi/lainsaadanto/1998/714"
   ],
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-29",
   "terms": {
+    "fi:parliament:1970": {
+      "election_date": "1970-03-15",
+      "start_date": "1970-03-23",
+      "end_date": "1972-01-10",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:1972": {
+      "election_date": "1972-01-02",
+      "start_date": "1972-01-10",
+      "end_date": "1975-09-27",
+      "date_basis": "result_confirmation"
+    },
+    "fi:parliament:1975": {
+      "election_date": "1975-09-21",
+      "start_date": "1975-09-27",
+      "end_date": "1979-03-24",
+      "date_basis": "result_confirmation"
+    },
     "fi:parliament:1979": {
       "election_date": "1979-03-18",
       "start_date": "1979-03-24",
